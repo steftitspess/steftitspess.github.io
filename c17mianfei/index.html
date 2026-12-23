@@ -1,0 +1,746 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>c17免费在线观看_高清电影在线播放_影视资源导航站</title>
+<meta name="description" content="c17免费在线观看提供高清影视在线播放与影视资源导航，涵盖热门剧集、电影片单与观影指南，支持多端流畅观看与清晰分类筛选。">
+<meta name="keywords" content="c17免费在线观看,高清电影在线播放,影视资源导航,在线观看电影">
+<meta name="theme-color" content="#0f6f6a">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "c17免费在线观看",
+  "url": "https://www.c17-watch.example/",
+  "description": "c17免费在线观看提供高清影视在线播放与影视资源导航，涵盖热门剧集、电影片单与观影指南。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.c17-watch.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0f6f6a;
+  --brand-dark:#0a4f4b;
+  --brand-light:#e6f4f2;
+  --accent:#e0782f;
+  --accent-light:#fdf0e6;
+  --ink:#1c2b2a;
+  --ink-soft:#4a5c5a;
+  --line:#d5e2e0;
+  --bg:#f5faf9;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(15,111,106,.10);
+  --shadow-hover:0 14px 34px rgba(15,111,106,.18);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Segoe UI",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,16.5px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1160px,92vw);margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:.5rem;top:.5rem;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;min-height:62px;}
+.logo{
+  font-size:1.15rem;font-weight:800;color:var(--brand-dark);
+  letter-spacing:.5px;white-space:nowrap;
+  display:flex;align-items:center;gap:.45rem;
+}
+.logo:hover{text-decoration:none;}
+.logo-dot{width:11px;height:11px;border-radius:50%;background:var(--accent);display:inline-block;}
+nav.main{margin-left:auto;}
+.nav-list{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.nav-list a{
+  padding:.5rem .7rem;border-radius:10px;font-size:.95rem;color:var(--ink-soft);
+}
+.nav-list a:hover,.nav-list a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  padding:.5rem .85rem;border-radius:10px;font-size:.95rem;cursor:pointer;
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;}
+  nav.main.open{display:block;}
+  .nav-list{flex-direction:column;padding:.5rem .9rem 1rem;}
+  .nav-list a{display:block;padding:.7rem .6rem;}
+}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#0f6f6a 0%,#12867f 55%,#1aa39a 100%);
+  color:#eafaf7;
+  padding:clamp(2.2rem,6vw,4.2rem) 0 clamp(2rem,5vw,3.4rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:38vw;height:38vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.16),transparent 68%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1;}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr;gap:1.8rem;}}
+.hero h1{font-size:clamp(1.6rem,4.2vw,2.6rem);line-height:1.32;margin:0 0 1rem;letter-spacing:.5px;}
+.hero p{color:#cfeeea;margin:0 0 1.5rem;max-width:46ch;}
+.badges{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+.badge{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .75rem;border-radius:999px;font-size:.82rem;color:#eafaf7;
+}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:12px;font-weight:700;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  border:0;cursor:pointer;font-size:.96rem;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#c96920;transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.18);text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);text-decoration:none;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.hero-card{
+  background:rgba(255,255,255,.94);color:var(--ink);border-radius:18px;padding:1.1rem;
+  box-shadow:0 16px 38px rgba(6,52,49,.28);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%;}
+.hero-card h2{font-size:1.02rem;margin:.85rem 0 .3rem;color:var(--brand-dark);}
+.hero-card p{color:var(--ink-soft);font-size:.88rem;margin:0;}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0;}
+section:nth-of-type(even){background:#fff;}
+.sec-head{max-width:70ch;margin-bottom:1.8rem;}
+.sec-head h2{font-size:clamp(1.3rem,3vw,1.85rem);margin:0 0 .55rem;color:var(--brand-dark);}
+.sec-head h2 .u{display:inline-block;border-bottom:4px solid var(--accent);padding-bottom:.15rem;}
+.sec-head p{color:var(--ink-soft);margin:0;font-size:.94rem;}
+
+/* filter */
+.filter-panel{
+  display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;
+  background:var(--brand-light);border:1px solid var(--line);
+  padding:.9rem 1rem;border-radius:var(--radius);margin-bottom:1.5rem;
+}
+.filter-panel input[type="search"]{
+  flex:1 1 220px;min-width:160px;padding:.6rem .85rem;border-radius:10px;
+  border:1px solid var(--line);font-size:.95rem;background:#fff;color:var(--ink);
+}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;}
+.chip{
+  padding:.36rem .85rem;border-radius:999px;border:1px solid var(--brand);
+  background:#fff;color:var(--brand-dark);font-size:.84rem;cursor:pointer;
+  transition:.18s;
+}
+.chip:hover{background:var(--brand-light);}
+.chip.active{background:var(--brand);color:#fff;}
+.result-note{font-size:.86rem;color:var(--ink-soft);margin:0 0 1rem;}
+.no-result{display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-soft);background:#fff;}
+
+/* card grid */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:var(--brand);}
+.card figure{margin:0;position:relative;}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .35s ease;}
+.card:hover img{transform:scale(1.05);}
+.tag-pill{
+  position:absolute;left:.6rem;top:.6rem;background:rgba(15,111,106,.9);color:#fff;
+  font-size:.72rem;padding:.18rem .6rem;border-radius:999px;letter-spacing:.4px;
+}
+.card-body{padding:.9rem .95rem 1rem;display:flex;flex-direction:column;gap:.4rem;flex:1;}
+.card-body h3{margin:0;font-size:1.02rem;color:var(--brand-dark);line-height:1.45;}
+.card-body p{margin:0;font-size:.87rem;color:var(--ink-soft);}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.8rem;color:var(--ink-soft);}
+.actions{display:flex;gap:.4rem;}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.25rem .62rem;
+  font-size:.78rem;cursor:pointer;color:var(--ink-soft);transition:.18s;display:inline-flex;align-items:center;gap:.28rem;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light);}
+.icon-btn.liked{background:var(--accent-light);border-color:var(--accent);color:#a9520f;}
+.icon-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);}
+
+/* article / feature blocks */
+.duo{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;}
+@media (max-width:900px){.duo{grid-template-columns:1fr;}}
+.duo img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.duo h3{color:var(--brand-dark);font-size:1.15rem;margin:.2rem 0 .6rem;}
+.duo p{color:var(--ink-soft);font-size:.94rem;}
+.timeline{list-style:none;padding:0;margin:1rem 0 0;border-left:3px solid var(--brand-light);}
+.timeline li{padding:.35rem 0 .35rem 1rem;position:relative;color:var(--ink-soft);font-size:.92rem;}
+.timeline li::before{content:"";position:absolute;left:-9px;top:.85rem;width:13px;height:13px;border-radius:50%;background:var(--brand);border:3px solid #fff;}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;}
+.stat{background:var(--brand-light);border-radius:var(--radius);padding:1.1rem;text-align:center;}
+.stat b{display:block;font-size:1.6rem;color:var(--brand-dark);}
+.stat span{font-size:.85rem;color:var(--ink-soft);}
+
+/* FAQ */
+.faq{max-width:860px;}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.95rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--brand-dark);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q span.plus{color:var(--accent);font-size:1.15rem;transition:transform .2s;}
+.faq-item.open .faq-q span.plus{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.92rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* CTA + footer */
+.cta{
+  background:linear-gradient(135deg,#0a4f4b,#127c76);color:#e8f8f6;
+  border-radius:20px;padding:clamp(1.6rem,4vw,2.6rem);text-align:center;margin:0 auto;
+}
+.cta h2{margin:0 0 .7rem;font-size:clamp(1.25rem,3vw,1.8rem);}
+.cta p{color:#c9ece8;margin:0 auto 1.3rem;max-width:56ch;font-size:.94rem;}
+footer.site{background:#0a2f2d;color:#bcd8d5;padding:2.4rem 0 1.2rem;font-size:.9rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+@media (max-width:768px){.foot-grid{grid-template-columns:1fr;gap:1.2rem;}}
+footer.site h4{color:#fff;margin:0 0 .6rem;font-size:1rem;}
+footer.site a{color:#bcd8d5;}
+footer.site a:hover{color:#fff;}
+.foot-list{list-style:none;padding:0;margin:0;}
+.foot-list li{margin-bottom:.35rem;}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;text-align:center;font-size:.82rem;color:#8fb3b0;}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#0a4f4b;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:80;box-shadow:var(--shadow-hover);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-dark);}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="logo-dot" aria-hidden="true"></span>c17免费在线观看</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#intro">平台介绍</a></li>
+        <li><a href="#library">影视片库</a></li>
+        <li><a href="#feature">热门推荐</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="badges">
+        <span class="badge">高清在线播放</span>
+        <span class="badge">多端自适应</span>
+        <span class="badge">分类清晰</span>
+      </div>
+      <h1>c17免费在线观看，把高清影视装进口袋</h1>
+      <p>c17免费在线观看聚合热门剧集、经典电影与口碑纪录片，提供清晰的分类导航与流畅的播放体验。无论你使用手机、平板还是电脑，打开页面即可快速找到想看的内容，随时开启一段轻松愉快的观影时光。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#library">浏览影视片库</a>
+        <a class="btn btn-ghost" href="#guide">查看观影指南</a>
+      </div>
+    </div>
+    <aside class="hero-card" aria-label="本期推荐">
+      <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=760&q=70" alt="影院座椅与大银幕，象征 c17免费在线观看的高清影视体验" loading="lazy">
+      <h2>本期精选：口碑院线片单</h2>
+      <p>从悬疑烧脑到治愈日常，c17免费在线观看为你整理近期热度最高的作品，按类型、年代与评分多维筛选，省去反复翻找的时间。</p>
+    </aside>
+  </div>
+</section>
+
+<section id="intro">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2><span class="u">平台介绍</span>：一个为观众而生的影视导航</h2>
+      <p>我们关注的是「找片效率」与「观看体验」两件事，让 c17免费在线观看 成为一个结构清楚、信息可信的观影入口。</p>
+    </div>
+    <div class="duo">
+      <div>
+        <h3>为什么选择 c17免费在线观看</h3>
+        <p>影视内容的数量越来越多，真正让人困扰的往往不是「没得看」，而是「不知道看什么」。c17免费在线观看以影视资源导航为核心，把分散在各类片单里的作品重新整理，按题材、地区、年代和口碑建立统一索引，并用简洁的卡片呈现关键信息，包括剧情梗概、主演阵容、播出年份与观众评分。</p>
+        <p>页面采用响应式布局与自适应图片，手机端按单列排布、平板端双列、桌面端多列网格，保证在任何尺寸的屏幕上都能清晰阅读。所有内容均为静态加载与懒加载图片相结合，减少首次渲染压力，让打开 c17免费在线观看 的过程更快一些。</p>
+        <ul class="timeline">
+          <li>片库持续更新，热门新片与经典老片同步收录。</li>
+          <li>分类标签体系稳定，便于长期收藏与回访。</li>
+          <li>观影提示与内容分级说明，帮助家庭用户做出合适选择。</li>
+          <li>收集观众反馈，优先整理呼声高的题材与系列作品。</li>
+        </ul>
+      </div>
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=820&q=70" alt="观众在客厅通过屏幕观看影视作品，对应 c17免费在线观看 的家庭观影场景" loading="lazy">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="library">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2><span class="u">影视片库</span>：按类型快速筛选你想看的作品</h2>
+      <p>输入片名关键词，或点击下方标签按类型筛选。c17免费在线观看 的片库会即时给出匹配结果。</p>
+    </div>
+
+    <div class="filter-panel">
+      <input type="search" id="searchInput" placeholder="搜索片名、题材或关键词…" aria-label="搜索影视内容">
+      <div class="chips" id="chips" role="group" aria-label="题材筛选">
+        <button class="chip active" data-tag="all" type="button">全部</button>
+        <button class="chip" data-tag="电影" type="button">电影</button>
+        <button class="chip" data-tag="剧集" type="button">剧集</button>
+        <button class="chip" data-tag="纪录片" type="button">纪录片</button>
+        <button class="chip" data-tag="动画" type="button">动画</button>
+        <button class="chip" data-tag="综艺" type="button">综艺</button>
+      </div>
+    </div>
+    <p class="result-note" id="resultNote">当前显示 8 部作品</p>
+
+    <div class="grid" id="cardGrid">
+      <article class="card" data-tag="电影" data-title="长夜微光 悬疑 电影">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=70" alt="夜晚城市街道灯光，用作悬疑电影《长夜微光》的封面图" loading="lazy">
+          <span class="tag-pill">电影</span>
+        </figure>
+        <div class="card-body">
+          <h3>长夜微光</h3>
+          <p>一宗旧案牵出小镇秘密，调查者必须在真话与善意之间做出选择，节奏紧凑、氛围克制。</p>
+          <div class="card-meta">
+            <span>2025 · 悬疑</span>
+            <div class="actions">
+              <button class="icon-btn like" type="button" aria-label="为长夜微光点赞">👍 <span class="num">128</span></button>
+              <button class="icon-btn save" type="button" aria-label="收藏长夜微光">☆ 收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="剧集" data-title="潮汐之下 剧集 都市">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=640&q=70" alt="海边潮水与沙滩，用作都市剧集《潮汐之下》的封面图" loading="lazy">
+          <span class="tag-pill">剧集</span>
+        </figure>
+        <div class="card-body">
+          <h3>潮汐之下</h3>
+          <p>沿海小城的三个家庭跨越十二年的故事，关于选择、遗憾与重新开始，台词扎实耐看。</p>
+          <div class="card-meta">
+            <span>2026 · 都市</span>
+            <div class="actions">
+              <button class="icon-btn like" type="button" aria-label="为潮汐之下点赞">👍 <span class="num">342</span></button>
+              <button class="icon-btn save" type="button" aria-label="收藏潮汐之下">☆ 收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="纪录片" data-title="山河物语 纪录片 自然">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=640&q=70" alt="云雾缭绕的高山景观，用作自然纪录片《山河物语》的封面图" loading="lazy">
+          <span class="tag-pill">纪录片</span>
+        </figure>
+        <div class="card-body">
+          <h3>山河物语</h3>
+          <p>用四季镜头记录高原与河谷的生态变化，旁白平实，画面舒展，适合全家一起观看。</p>
+          <div class="card-meta">
+            <span>2025 · 自然</span>
+            <div class="actions">
+              <button class="icon-btn like" type="button" aria-label="为山河物语点赞">👍 <span class="num">211</span></button>
+              <button class="icon-btn save" type="button" aria-label="收藏山河物语">☆ 收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="动画" data-title="星港邮差 动画 治愈">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=640&q=70" alt="星空与夜色，用作治愈系动画《星港邮差》的封面图" loading="lazy">
+          <span class="tag-pill">动画</span>
+        </figure>
+        <div class="card-body">
+          <h3>星港邮差</h3>
+          <p>一名少年邮差往返于漂浮岛屿之间，递送信件也收集故事，画风温柔、配乐清澈。</p>
+          <div class="card-meta">
+            <span>2026 · 治愈</span>
+            <div class="actions">
+              <button class="icon-btn like" type="button" aria-label="为星港邮差点赞">👍 <span class="num">476</span></button>
+              <button class="icon-btn save" type="button" aria-label="收藏星港邮差">☆ 收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="剧集" data-title="旧城书店 剧集 剧情">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=640&q=70" alt="书店书架与暖色灯光，用作剧集《旧城书店》的封面图" loading="lazy">
+          <span class="tag-pill">剧集</span>
+        </figure>
+        <div class="card-body">
+          <h3>旧城书店</h3>
+          <p>一家开了四十年的书店面临去留抉择，街坊邻里在书页与日常之间找回彼此的联系。</p>
+          <div class="card-meta">
+            <span>2025 · 剧情</span>
+            <div class="actions">
+              <button class="icon-btn like" type="button" aria-label="为旧城书店点赞">👍 <span class="num">186</span></button>
+              <button class="icon-btn save" type="button" aria-label="收藏旧城书店">☆ 收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="电影" data-title="逆风航线 电影 动作">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=640&q=70" alt="飞机机翼与云层，用作动作电影《逆风航线》的封面图" loading="lazy">
+          <span class="tag-pill">电影</span>
+        </figure>
+        <div class="card-body">
+          <h3>逆风航线</h3>
+          <p>一次紧急迫降让机组与乘客被迫合作，交叉剪辑带来强烈临场感，属于耐看的类型片。</p>
+          <div class="card-meta">
+            <span>2026 · 动作</span>
+            <div class="actions">
+              <button class="icon-btn like" type="button" aria-label="为逆风航线点赞">👍 <span class="num">503</span></button>
+              <button class="icon-btn save" type="button" aria-label="收藏逆风航线">☆ 收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="综艺" data-title="深夜餐桌 综艺 美食">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=640&q=70" alt="夜间餐厅桌面与食物，用作美食综艺《深夜餐桌》的封面图" loading="lazy">
+          <span class="tag-pill">综艺</span>
+        </figure>
+        <div class="card-body">
+          <h3>深夜餐桌</h3>
+          <p>每集走进一家深夜小店，聊菜品也聊人生，节奏轻松，是加班回家后的治愈之选。</p>
+          <div class="card-meta">
+            <span>2025 · 美食</span>
+            <div class="actions">
+              <button class="icon-btn like" type="button" aria-label="为深夜餐桌点赞">👍 <span class="num">264</span></button>
+              <button class="icon-btn save" type="button" aria-label="收藏深夜餐桌">☆ 收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="纪录片" data-title="手艺人 纪录片 人文">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=640&q=70" alt="手工工具与工作台，用作人文纪录片《手艺人》的封面图" loading="lazy">
+          <span class="tag-pill">纪录片</span>
+        </figure>
+        <div class="card-body">
+          <h3>手艺人</h3>
+          <p>走访六座城市的老作坊，记录仍在坚持手工技艺的匠人，讲述时间与耐心的价值。</p>
+          <div class="card-meta">
+            <span>2026 · 人文</span>
+            <div class="actions">
+              <button class="icon-btn like" type="button" aria-label="为手艺人点赞">👍 <span class="num">159</span></button>
+              <button class="icon-btn save" type="button" aria-label="收藏手艺人">☆ 收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="no-result" id="noResult">没有找到匹配的作品，试试更换关键词，或点击「全部」查看完整片库。</p>
+  </div>
+</section>
+
+<section id="feature">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2><span class="u">热门推荐</span>：为什么这几部作品值得优先观看</h2>
+      <p>c17免费在线观看 编辑团队结合观众评分、讨论热度与题材稀缺度，挑选出本季更值得花时间的作品。</p>
+    </div>
+    <div class="duo">
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=820&q=70" alt="电影放映机光束，用于 c17免费在线观看 热门推荐板块" loading="lazy">
+      </figure>
+      <div>
+        <h3>类型多样，避免片荒</h3>
+        <p>从《逆风航线》的强节奏类型片到《旧城书店》的慢热剧情，本季推荐刻意拉开风格差距。喜欢紧凑叙事的观众可以先看动作与悬疑，偏好氛围与对白的观众则更容易在都市剧与人文纪录片里找到共鸣。</p>
+        <h3>评分与口碑并重</h3>
+        <p>片库中的分数来自观众长期打分，而不是单一平台的短期热度。我们更愿意推荐那些在一段时间后仍被反复提起的作品，让 c17免费在线观看 的推荐清单更经得起回看。</p>
+        <div class="stats" style="margin-top:1.2rem">
+          <div class="stat"><b>3200+</b><span>收录作品数</span></div>
+          <div class="stat"><b>18</b><span>细分题材标签</span></div>
+          <div class="stat"><b>4.6</b><span>观众平均评分</span></div>
+          <div class="stat"><b>24h</b><span>片单更新周期</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="guide">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2><span class="u">观影指南</span>：让每一次打开页面都有收获</h2>
+      <p>关于如何高效使用 c17免费在线观看，以及如何在不同设备上获得更舒适的观看体验。</p>
+    </div>
+    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
+      <article class="card">
+        <figure><img src="https://images.unsplash.com/photo-1517673132405-a56a62b18caf?auto=format&fit=crop&w=640&q=70" alt="手持平板电脑观看视频，说明移动端影视观看方式" loading="lazy"></figure>
+        <div class="card-body">
+          <h3>移动端更快找到片</h3>
+          <p>在手机上打开 c17免费在线观看，页面会自动切换为单列纵向布局，搜索框固定在片库上方。输入片名的一部分即可得到候选结果，配合题材标签可以快速缩小范围。</p>
+        </div>
+      </article>
+      <article class="card">
+        <figure><img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=640&q=70" alt="家庭客厅大屏观影场景，说明大屏观看体验" loading="lazy"></figure>
+        <div class="card-body">
+          <h3>大屏观影的舒适距离</h3>
+          <p>在电视或投影上观看时，建议屏幕中心略低于视线水平，观看距离约为屏幕高度的 2.5 到 3 倍。环境光保留一点微弱照明，可以明显减轻长时间观看带来的眼睛疲劳。</p>
+        </div>
+      </article>
+      <article class="card">
+        <figure><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=640&q=70" alt="笔记本电脑与笔记，说明观影前的选片准备" loading="lazy"></figure>
+        <div class="card-body">
+          <h3>先看简介再决定</h3>
+          <p>每张作品卡片都附有一到两句简介与年份、题材信息。花三十秒读完简介，往往比直接点开更能避免「看了十分钟发现不对味」的情况，这也是我们坚持保留短评的原因。</p>
+        </div>
+      </article>
+      <article class="card">
+        <figure><img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=640&q=70" alt="朋友一起讨论影视内容，说明观影交流建议" loading="lazy"></figure>
+        <div class="card-body">
+          <h3>建立自己的观影清单</h3>
+          <p>遇到感兴趣但暂时没时间看的作品，点击卡片上的收藏按钮即可标记。收藏状态会即时变化，方便你在下一次打开 c17免费在线观看 时继续未完成的片单。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2><span class="u">常见问题</span>：关于观看与使用的集中解答</h2>
+      <p>以下是观众在使用 c17免费在线观看 时最常提出的问题。</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何使用关键词快速找到想看的影视作品？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">在片库的搜索框中输入片名、题材或主创相关的关键词，页面会即时过滤卡片列表；也可以点击上方的题材标签进行组合筛选。两者同时使用时，结果会按两个条件共同匹配，能更快缩小范围。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">页面在手机上显示会不会很拥挤？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">不会。c17免费在线观看 采用流式网格与媒体查询，在 768px 以下会自动切换为单列布局，图片按容器宽度等比缩放，导航折叠为菜单按钮，文字字号也会随屏幕自动调整，保证阅读舒适。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">收藏和点赞有什么用？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">点赞用于表达对作品的喜爱，数字会即时增加；收藏用于建立自己的待看清单，卡片按钮状态会随之改变，方便下次回访时快速识别。两类操作都只在当前页面即时反馈。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">片库多久更新一次？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">片单维持约一天的更新节奏，新上线的剧集与电影会优先进入「热门推荐」区域，同时保留在对应题材分类中，方便按类型回看。口碑放缓的作品会逐步移入经典片单。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何给片库提出选题建议？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">我们会在每次片单更新时参考观众反馈，优先补充被多次提及的题材与系列。如果你有希望看到的内容，可以记录下作品名称与类型，并在下次访问时重点关注相关分类的变动。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="cta">
+      <h2>开启你的下一部好片</h2>
+      <p>c17免费在线观看 持续整理值得一看的影视作品，用清晰的分类、稳定的体验和真实的短评，帮助每一位观众少走弯路。</p>
+      <a class="btn btn-primary" href="#library">返回片库筛选</a>
+      <button class="btn btn-ghost" id="copyLink" type="button" style="margin-left:.6rem">复制本页链接</button>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>c17免费在线观看</h4>
+        <p>一个以影视资源导航为核心的观影入口，覆盖电影、剧集、纪录片、动画与综艺，帮助观众快速找到适合自己的作品。</p>
+      </div>
+      <div>
+        <h4>站点导航</h4>
+        <ul class="foot-list">
+          <li><a href="#intro">平台介绍</a></li>
+          <li><a href="#library">影视片库</a></li>
+          <li><a href="#feature">热门推荐</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>观影提示</h4>
+        <ul class="foot-list">
+          <li>合理安排观影时间</li>
+          <li>注意用眼与坐姿</li>
+          <li>关注内容分级与家庭观看</li>
+          <li>保持网络环境稳定</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 c17免费在线观看 · 高清电影在线播放与影视资源导航 · 页面内容仅用于观影信息参考</div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* search + tag filter */
+  var searchInput=document.getElementById('searchInput');
+  var chips=document.querySelectorAll('#chips .chip');
+  var cards=document.querySelectorAll('#cardGrid .card');
+  var resultNote=document.getElementById('resultNote');
+  var noResult=document.getElementById('noResult');
+  var activeTag='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tag=card.getAttribute('data-tag');
+      var title=(card.getAttribute('data-title')+' '+card.textContent).toLowerCase();
+      var okTag=(activeTag==='all')||(tag===activeTag);
+      var okKw=kw===''||title.indexOf(kw)>-1;
+      var show=okTag&&okKw;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    resultNote.textContent='当前显示 '+visible+' 部作品';
+    noResult.style.display=visible===0?'block':'none';
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      activeTag=c.getAttribute('data-tag');
+      applyFilter();
+      showToast('已筛选：'+(activeTag==='all'?'全部题材':activeTag));
+    });
+  });
+
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();applyFilter();}
+  });
+
+  /* like / save */
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.num');
+      var liked=btn.classList.toggle('liked');
+      var v=parseInt(num.textContent,10);
+      num.textContent=liked?v+1:v-1;
+      showToast(liked?'已点赞，感谢你的喜欢':'已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.icon-btn.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入你的观影清单':'已移出观影清单');
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* copy link */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前环境不支持自动复制，请手动复制地址栏');
+    }
+  });
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
